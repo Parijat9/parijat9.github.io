@@ -16,6 +16,8 @@ Screenshots captured from the published website on 20 October 2026.
 
 ## Run locally
 
+From the repository root (the folder containing `index.html`), start the local server:
+
 ```sh
 python -m http.server 8000
 ```
