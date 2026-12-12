@@ -19,10 +19,10 @@ Screenshots captured from the published website on 20 October 2026.
 From the repository root (the folder containing `index.html`), start the local server:
 
 ```sh
-python -m http.server 8000
+python -m http.server --bind 127.0.0.1 8000
 ```
 
-Open http://localhost:8000. No package installation or build step is required.
+Open http://127.0.0.1:8000. No package installation or build step is required.
 
 - `index.html`: content and page structure.
 - `style.css` and `story.css`: layout, responsive styles and transitions.
