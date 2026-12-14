@@ -22,7 +22,7 @@ From the repository root (the folder containing `index.html`), start the local s
 python -m http.server --bind 127.0.0.1 8000
 ```
 
-Open http://127.0.0.1:8000. No package installation or build step is required.
+Once the server starts, [open the local portfolio preview](http://127.0.0.1:8000/). No package installation or build step is required.
 
 - `index.html`: content and page structure.
 - `style.css` and `story.css`: layout, responsive styles and transitions.
