@@ -27,6 +27,6 @@ Once the server starts, [open the local portfolio preview](http://127.0.0.1:8000
 - `index.html`: content and page structure.
 - `style.css` and `story.css`: layout, responsive styles and transitions.
 - `app.js` and `story.js`: navigation, motion and project previews.
-- `reports/`: public demonstration reports.
+- [`reports/`](reports/): public demonstration reports.
 
 GitHub Pages publishes the `main` branch. The site supports keyboard navigation, reduced motion and a motion pause control.
