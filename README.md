@@ -24,7 +24,7 @@ python -m http.server --bind 127.0.0.1 8000
 
 Once the server starts, [open the local portfolio preview](http://127.0.0.1:8000/). No package installation or build step is required.
 
-- `index.html`: content and page structure.
+- [`index.html`](index.html): content and page structure.
 - `style.css` and `story.css`: layout, responsive styles and transitions.
 - `app.js` and `story.js`: navigation, motion and project previews.
 - [`reports/`](reports/): public demonstration reports.
