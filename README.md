@@ -22,7 +22,7 @@ From the repository root (the folder containing `index.html`), start the local s
 python -m http.server --bind 127.0.0.1 8000
 ```
 
-Once the server starts, [open the local portfolio preview](http://127.0.0.1:8000/). No package installation or build step is required.
+Once the server starts, [open the local portfolio preview](http://127.0.0.1:8000/). No package installation or build step is required. To stop the preview server, press `Ctrl+C` in the terminal where you started it.
 
 - [`index.html`](index.html): content and page structure.
 - `style.css` and `story.css`: layout, responsive styles and transitions.
